@@ -1,0 +1,27 @@
+#!/bin/bash
+#SBATCH -J teste
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=16
+#SBATCH --exclusive
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH -t 00:10:00
+#SBATCH -o %x.%j.out
+
+# TESTE RÁPIDO (N = 500): valida as flags do mpirun e o mapeamento dos processos
+# antes de gastar vagas da fila com as medições. NÃO é medição: não entra nos
+# resultados. Confira nas linhas "MCW rank ... bound to" que cada processo caiu
+# onde esperado e que a verificação é igual à da versão sequencial (-n 500).
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+export LD_LIBRARY_PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/lib:$LD_LIBRARY_PATH
+echo "Job: $SLURM_JOB_ID  Nós: $SLURM_JOB_NODELIST"
+
+run() { echo; echo "##### $*"; mpirun "$@" ./paralelo -n 500 2>&1 | grep -vE "^\s+Processo"; }
+
+run -np 8  --map-by ppr:4:node  --bind-to core --report-bindings                                    # 2 x 4
+run -np 16 --map-by ppr:8:node  --bind-to core --report-bindings                                    # 2 x 8
+run -np 8  --map-by ppr:8:node  --bind-to core --report-bindings                                    # 1 x 8 (primeiro nó)
+run -np 16 --use-hwthread-cpus --map-by ppr:16:node --bind-to hwthread --report-bindings            # 1 x 16
+run -np 32 --oversubscribe --map-by ppr:32:node --bind-to none                                      # 1 x 32
+run -np 7  --map-by ppr:7:node  --bind-to core                                                      # N=500 não divisível por 7

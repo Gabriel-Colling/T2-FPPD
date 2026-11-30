@@ -1,0 +1,33 @@
+#!/bin/bash
+#SBATCH -J par-1x32
+#SBATCH -N 1
+#SBATCH --ntasks-per-node=16
+#SBATCH --exclusive
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+# Configuração: 1 nó(s) x 32 processos por nó = 32 processos, N = 5000.
+# Ocupação: 32 processos em 16 threads: oversubscribe, sem afinidade.
+# 10 repetições em nós exclusivos. Compilar antes, no frontend:
+#   export PKG_CONFIG_PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/lib/pkgconfig
+#   go build -o paralelo .
+# e submeter, a partir da pasta paralelo/, com:
+#   sbatch par-1x32.job
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+export LD_LIBRARY_PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+for r in $(seq 1 10); do
+  echo "== Repetição $r"
+  # O mapeamento dos processos nos núcleos é registrado na 1ª repetição.
+  RB=""; [ $r -eq 1 ] && RB="--report-bindings"
+  mpirun -np 32 --oversubscribe --map-by ppr:32:node --bind-to none $RB ./paralelo
+done
+
+echo "Fim:    $(date)"

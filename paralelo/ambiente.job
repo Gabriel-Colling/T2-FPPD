@@ -1,0 +1,30 @@
+#!/bin/bash
+#SBATCH -J ambiente
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=2
+#SBATCH --exclusive
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH -t 00:10:00
+#SBATCH -o %x.%j.out
+
+# Parte da entrega: saída do 01-hello em 2 nós e do lscpu de um nó de computação.
+# Compilar o hello antes, no frontend, a partir do repositório lad-go-mpi:
+#   cd lad-go-mpi && source setup.sh && make
+# Ajuste HELLO se o repositório estiver em outro lugar.
+HELLO=$HOME/lad-go-mpi/bin/01-hello
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+export LD_LIBRARY_PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+echo; echo "===== 01-hello (2 nós) ====="
+mpirun -np 4 --map-by ppr:2:node $HELLO
+
+echo; echo "===== lscpu (um nó de computação) ====="
+srun -N 1 -n 1 lscpu
+
+echo; echo "Fim:    $(date)"
