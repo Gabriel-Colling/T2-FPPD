@@ -1,0 +1,330 @@
+Início: Mon Nov 30 20:08:23 -03 2026
+Job:    48929
+Nós:    atlantica[08,10]
+== Repetição 1
+[atlantica08:1059957] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica08:1059957] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica08:1059957] MCW rank 2 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica08:1059957] MCW rank 3 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica08:1059957] MCW rank 4 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica08:1059957] MCW rank 5 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica08:1059957] MCW rank 6 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica08:1059957] MCW rank 7 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+[atlantica10:787151] MCW rank 8 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica10:787151] MCW rank 9 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+[atlantica10:787151] MCW rank 10 bound to socket 0[core 2[hwt 0-1]]: [../../BB/..][../../../..]
+[atlantica10:787151] MCW rank 11 bound to socket 0[core 3[hwt 0-1]]: [../../../BB][../../../..]
+[atlantica10:787151] MCW rank 12 bound to socket 1[core 4[hwt 0-1]]: [../../../..][BB/../../..]
+[atlantica10:787151] MCW rank 13 bound to socket 1[core 5[hwt 0-1]]: [../../../..][../BB/../..]
+[atlantica10:787151] MCW rank 14 bound to socket 1[core 6[hwt 0-1]]: [../../../..][../../BB/..]
+[atlantica10:787151] MCW rank 15 bound to socket 1[core 7[hwt 0-1]]: [../../../..][../../../BB]
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.686 s
+Tempo de distribuição:  1.083 s
+Tempo de cálculo:       31.069 s
+Tempo de coleta:        0.599 s
+Tempo total:            33.436 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=31.031 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.993 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=31.069 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=31.058 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=31.007 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=30.820 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=30.908 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=30.890 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.996 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.877 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.885 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.877 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.870 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.908 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.861 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.904 s
+Cálculo mínimo/máximo/média: 17.861 / 31.069 / 24.435 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.689 s
+Tempo de distribuição:  1.108 s
+Tempo de cálculo:       31.132 s
+Tempo de coleta:        0.617 s
+Tempo total:            33.547 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=31.005 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.778 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.727 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.696 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=31.083 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=31.132 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=31.132 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=31.096 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.932 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.815 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.885 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.923 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.911 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.882 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.889 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.970 s
+Cálculo mínimo/máximo/média: 17.815 / 31.132 / 24.429 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.686 s
+Tempo de distribuição:  1.104 s
+Tempo de cálculo:       31.114 s
+Tempo de coleta:        0.552 s
+Tempo total:            33.455 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=31.114 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.934 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.902 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=31.040 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=30.956 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=30.970 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=30.914 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=30.970 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=18.038 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.864 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.850 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.819 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.908 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.932 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.896 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.838 s
+Cálculo mínimo/máximo/média: 17.819 / 31.114 / 24.434 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.687 s
+Tempo de distribuição:  1.124 s
+Tempo de cálculo:       31.304 s
+Tempo de coleta:        0.608 s
+Tempo total:            33.723 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=30.923 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.665 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.662 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.688 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=31.229 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=31.303 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=31.182 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=31.198 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=18.059 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.859 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.826 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.862 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.998 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.903 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.985 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.958 s
+Cálculo mínimo/máximo/média: 17.826 / 31.303 / 24.456 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.687 s
+Tempo de distribuição:  1.113 s
+Tempo de cálculo:       31.220 s
+Tempo de coleta:        0.596 s
+Tempo total:            33.616 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=30.944 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.672 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.759 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.623 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=31.146 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=31.080 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=31.220 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=31.208 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.970 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.835 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.888 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.820 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.868 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.905 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.908 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.905 s
+Cálculo mínimo/máximo/média: 17.820 / 31.220 / 24.422 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.688 s
+Tempo de distribuição:  1.122 s
+Tempo de cálculo:       31.349 s
+Tempo de coleta:        0.524 s
+Tempo total:            33.684 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=30.916 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.484 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.445 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.441 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=31.283 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=31.310 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=31.321 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=31.349 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.973 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.896 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.849 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.842 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.920 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.877 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.933 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.920 s
+Cálculo mínimo/máximo/média: 17.842 / 31.349 / 24.422 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.688 s
+Tempo de distribuição:  1.087 s
+Tempo de cálculo:       31.114 s
+Tempo de coleta:        0.489 s
+Tempo total:            33.378 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=31.114 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.980 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=31.018 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.978 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=30.975 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=30.881 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=30.904 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=30.941 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.995 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.869 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.901 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.923 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.877 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.887 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.889 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.918 s
+Cálculo mínimo/máximo/média: 17.869 / 31.114 / 24.441 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.688 s
+Tempo de distribuição:  1.105 s
+Tempo de cálculo:       31.157 s
+Tempo de coleta:        0.559 s
+Tempo total:            33.509 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=30.974 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=30.657 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.660 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.756 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=31.066 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=31.123 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=31.141 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=31.157 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.994 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.878 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.928 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.882 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.912 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.904 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.899 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.834 s
+Cálculo mínimo/máximo/média: 17.834 / 31.157 / 24.423 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.687 s
+Tempo de distribuição:  1.078 s
+Tempo de cálculo:       31.079 s
+Tempo de coleta:        0.608 s
+Tempo total:            33.452 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=31.078 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=31.014 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.976 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.946 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=30.917 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=30.953 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=30.936 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=30.943 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.963 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.877 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.886 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.925 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.907 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.875 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.839 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.897 s
+Cálculo mínimo/máximo/média: 17.839 / 31.078 / 24.433 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=16, host(rank0)=atlantica08
+Tempo de geração:       0.684 s
+Tempo de distribuição:  1.090 s
+Tempo de cálculo:       31.089 s
+Tempo de coleta:        0.621 s
+Tempo total:            33.485 s
+Cálculo por processo:
+  Processo   0  host=atlantica08  linhas=313  cálculo=31.089 s
+  Processo   1  host=atlantica08  linhas=313  cálculo=31.029 s
+  Processo   2  host=atlantica08  linhas=313  cálculo=30.978 s
+  Processo   3  host=atlantica08  linhas=313  cálculo=30.995 s
+  Processo   4  host=atlantica08  linhas=313  cálculo=30.970 s
+  Processo   5  host=atlantica08  linhas=313  cálculo=30.892 s
+  Processo   6  host=atlantica08  linhas=313  cálculo=30.960 s
+  Processo   7  host=atlantica08  linhas=313  cálculo=30.971 s
+  Processo   8  host=atlantica10  linhas=312  cálculo=17.941 s
+  Processo   9  host=atlantica10  linhas=312  cálculo=17.832 s
+  Processo  10  host=atlantica10  linhas=312  cálculo=17.888 s
+  Processo  11  host=atlantica10  linhas=312  cálculo=17.885 s
+  Processo  12  host=atlantica10  linhas=312  cálculo=17.900 s
+  Processo  13  host=atlantica10  linhas=312  cálculo=17.908 s
+  Processo  14  host=atlantica10  linhas=312  cálculo=17.940 s
+  Processo  15  host=atlantica10  linhas=312  cálculo=17.900 s
+Cálculo mínimo/máximo/média: 17.832 / 31.089 / 24.442 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Mon Nov 30 20:14:02 -03 2026

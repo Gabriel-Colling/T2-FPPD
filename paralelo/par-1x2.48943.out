@@ -1,0 +1,176 @@
+Início: Mon Nov 30 20:29:16 -03 2026
+Job:    48943
+Nós:    atlantica15
+== Repetição 1
+[atlantica15:872332] MCW rank 0 bound to socket 0[core 0[hwt 0-1]]: [BB/../../..][../../../..]
+[atlantica15:872332] MCW rank 1 bound to socket 0[core 1[hwt 0-1]]: [../BB/../..][../../../..]
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.622 s
+Tempo de distribuição:  0.202 s
+Tempo de cálculo:       93.375 s
+Tempo de coleta:        0.061 s
+Tempo total:            94.260 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.375 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.711 s
+Cálculo mínimo/máximo/média: 92.711 / 93.375 / 93.043 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.628 s
+Tempo de distribuição:  0.158 s
+Tempo de cálculo:       93.141 s
+Tempo de coleta:        0.060 s
+Tempo total:            93.988 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.141 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.607 s
+Cálculo mínimo/máximo/média: 92.607 / 93.141 / 92.874 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.621 s
+Tempo de distribuição:  0.157 s
+Tempo de cálculo:       93.109 s
+Tempo de coleta:        0.059 s
+Tempo total:            93.947 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.109 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.505 s
+Cálculo mínimo/máximo/média: 92.505 / 93.109 / 92.807 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.621 s
+Tempo de distribuição:  0.201 s
+Tempo de cálculo:       93.007 s
+Tempo de coleta:        0.060 s
+Tempo total:            93.888 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.007 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.586 s
+Cálculo mínimo/máximo/média: 92.586 / 93.007 / 92.796 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.625 s
+Tempo de distribuição:  0.157 s
+Tempo de cálculo:       93.081 s
+Tempo de coleta:        0.061 s
+Tempo total:            93.924 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.081 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.638 s
+Cálculo mínimo/máximo/média: 92.638 / 93.081 / 92.860 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.619 s
+Tempo de distribuição:  0.156 s
+Tempo de cálculo:       93.117 s
+Tempo de coleta:        0.059 s
+Tempo total:            93.952 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.117 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.746 s
+Cálculo mínimo/máximo/média: 92.746 / 93.117 / 92.931 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.629 s
+Tempo de distribuição:  0.157 s
+Tempo de cálculo:       93.277 s
+Tempo de coleta:        0.063 s
+Tempo total:            94.127 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.277 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.616 s
+Cálculo mínimo/máximo/média: 92.616 / 93.277 / 92.947 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.630 s
+Tempo de distribuição:  0.166 s
+Tempo de cálculo:       93.370 s
+Tempo de coleta:        0.061 s
+Tempo total:            94.227 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.370 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.742 s
+Cálculo mínimo/máximo/média: 92.742 / 93.370 / 93.056 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.626 s
+Tempo de distribuição:  0.157 s
+Tempo de cálculo:       93.052 s
+Tempo de coleta:        0.060 s
+Tempo total:            93.894 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.052 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.512 s
+Cálculo mínimo/máximo/média: 92.512 / 93.052 / 92.782 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=2, host(rank0)=atlantica15
+Tempo de geração:       0.626 s
+Tempo de distribuição:  0.203 s
+Tempo de cálculo:       93.199 s
+Tempo de coleta:        0.061 s
+Tempo total:            94.088 s
+Cálculo por processo:
+  Processo   0  host=atlantica15  linhas=2500  cálculo=93.199 s
+  Processo   1  host=atlantica15  linhas=2500  cálculo=92.767 s
+Cálculo mínimo/máximo/média: 92.767 / 93.199 / 92.983 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Mon Nov 30 20:44:59 -03 2026
