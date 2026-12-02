@@ -1,8 +1,5 @@
-# Análise dos resultados
+## Diretório Oficial de Saídas e Scripts Auxiliares
 
-```bash
-python3 analise.py PASTA_COM_OS_OUT resultados/
-```
-Gera execucoes.csv (uma linha por execução), tabela.csv (mediana/mín/máx, speedup,
-eficiência), fases.csv e os gráficos. Requer pandas, numpy e matplotlib.
-Imprime a fração sequencial medida (geração/total na versão sequencial) e o teto 1/f.
+- **Fonte oficial de dados:** Utilize sempre o diretório `../saidas/` como entrada (`PASTA_COM_OS_OUT=../saidas`), onde estão centralizados todos os arquivos `.out` sem duplicação.
+- **`analise.py`:** Lê os `.out` de `saidas/` e gera `execucoes.csv`, `tabela.csv` e `fases.csv`.
+- **`por_no.py`:** Lê os tempos individuais por processo nos arquivos `.out` para calcular o desbalanceamento (razão máx./média) e a vazão por nó/socket (dados das Tabelas 5 e 6 do relatório).
